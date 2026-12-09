@@ -1,4 +1,4 @@
-# AegisQore — Post-Quantum AI Agent Firewall, Scoped EVM Policy Registry & MCP Server for QoreChain / QoreX
+# AegisQore: Post-Quantum AI Agent Firewall, Scoped EVM Policy Registry & MCP Server for QoreChain / QoreX
 
 ![AegisQore Featured Cover](docs/cover-image.png)
 
